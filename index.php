@@ -36,7 +36,6 @@ if ($menu_result) {
                             </a>
                         </li>
                     <?php endforeach; ?>
-                    <li><a href="admin/login.php" class="admin-link">Admin Girişi</a></li>
                 </ul>
             </nav>
         </div>
